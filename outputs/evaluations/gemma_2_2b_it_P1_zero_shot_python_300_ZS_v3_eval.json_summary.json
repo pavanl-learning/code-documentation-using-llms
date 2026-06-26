@@ -1,0 +1,31 @@
+{
+  "input_file": "outputs/raw_generations/open-source/gemma_2_2b_it_P1_zero_shot_python_300_ZS_v3.jsonl",
+  "num_samples": 300,
+  "model_name": "google/gemma-2-2b-it",
+  "prompt_template_id": "ZS",
+  "mean_latency_seconds": 29.820899333333333,
+  "mean_generated_word_count": 26.406666666666666,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.011138835949603253,
+  "mean_rouge1_fmeasure": 0.23207985521351626,
+  "mean_rouge2_fmeasure": 0.06123691296025739,
+  "mean_rougeL_fmeasure": 0.1801863007466193,
+  "mean_bertscore_f1": 0.8284071051954824,
+  "num_bertscore_skipped": 1,
+  "per_language": {
+    "python": {
+      "num_samples": 300,
+      "mean_latency_seconds": 29.820899333333333,
+      "mean_generated_word_count": 26.406666666666666,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.011138835949603253,
+      "mean_rouge1_fmeasure": 0.23207985521351626,
+      "mean_rouge2_fmeasure": 0.06123691296025739,
+      "mean_rougeL_fmeasure": 0.1801863007466193,
+      "mean_bertscore_f1": 0.8284071051954824,
+      "num_bertscore_skipped": 1
+    }
+  }
+}

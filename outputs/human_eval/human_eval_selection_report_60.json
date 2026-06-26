@@ -1,0 +1,498 @@
+{
+  "python": {
+    "num_selected": 20,
+    "samples": [
+      {
+        "sample_id": "python_000021",
+        "func_name": "",
+        "combined_score": 0.3475841263029946,
+        "bleu": 0.008312565735249721,
+        "rougeL_fmeasure": 0.1846153846153846,
+        "bertscore_f1": 0.8498244285583496
+      },
+      {
+        "sample_id": "python_000276",
+        "func_name": "",
+        "combined_score": 0.3343385540708323,
+        "bleu": 0.008687475782716616,
+        "rougeL_fmeasure": 0.13793103448275862,
+        "bertscore_f1": 0.8563971519470215
+      },
+      {
+        "sample_id": "python_000600",
+        "func_name": "",
+        "combined_score": 0.42699629280002505,
+        "bleu": 0.03919778618594477,
+        "rougeL_fmeasure": 0.380952380952381,
+        "bertscore_f1": 0.8608387112617493
+      },
+      {
+        "sample_id": "python_000602",
+        "func_name": "",
+        "combined_score": 0.3086785988370054,
+        "bleu": 0.0048742862874500996,
+        "rougeL_fmeasure": 0.046511627906976744,
+        "bertscore_f1": 0.8746498823165894
+      },
+      {
+        "sample_id": "python_000942",
+        "func_name": "",
+        "combined_score": 0.3023784569331578,
+        "bleu": 0.0,
+        "rougeL_fmeasure": 0.05714285714285715,
+        "bertscore_f1": 0.8499925136566162
+      },
+      {
+        "sample_id": "python_000961",
+        "func_name": "",
+        "combined_score": 0.33225240530791106,
+        "bleu": 0.0,
+        "rougeL_fmeasure": 0.11111111111111112,
+        "bertscore_f1": 0.8856461048126221
+      },
+      {
+        "sample_id": "python_001760",
+        "func_name": "",
+        "combined_score": 0.4857245025700285,
+        "bleu": 0.16214090505691686,
+        "rougeL_fmeasure": 0.38596491228070173,
+        "bertscore_f1": 0.909067690372467
+      },
+      {
+        "sample_id": "python_001991",
+        "func_name": "",
+        "combined_score": 0.37667359927841315,
+        "bleu": 0.007678432706586176,
+        "rougeL_fmeasure": 0.28571428571428564,
+        "bertscore_f1": 0.8366280794143677
+      },
+      {
+        "sample_id": "python_002084",
+        "func_name": "",
+        "combined_score": 0.2719106276830037,
+        "bleu": 0.0,
+        "rougeL_fmeasure": 0.0,
+        "bertscore_f1": 0.8157318830490112
+      },
+      {
+        "sample_id": "python_002223",
+        "func_name": "",
+        "combined_score": 0.4345999791251364,
+        "bleu": 0.08309327583315261,
+        "rougeL_fmeasure": 0.3333333333333333,
+        "bertscore_f1": 0.8873733282089233
+      },
+      {
+        "sample_id": "python_002246",
+        "func_name": "",
+        "combined_score": 0.37402478147970925,
+        "bleu": 0.0056414392419841305,
+        "rougeL_fmeasure": 0.28125,
+        "bertscore_f1": 0.8351829051971436
+      },
+      {
+        "sample_id": "python_002753",
+        "func_name": "",
+        "combined_score": 0.3327473646417842,
+        "bleu": 0.006510755202591488,
+        "rougeL_fmeasure": 0.1395348837209302,
+        "bertscore_f1": 0.852196455001831
+      },
+      {
+        "sample_id": "python_002782",
+        "func_name": "",
+        "combined_score": 0.3738740691170493,
+        "bleu": 0.029116982435709957,
+        "rougeL_fmeasure": 0.23255813953488372,
+        "bertscore_f1": 0.8599470853805542
+      },
+      {
+        "sample_id": "python_002812",
+        "func_name": "",
+        "combined_score": 0.40814044857288456,
+        "bleu": 0.04841524713034601,
+        "rougeL_fmeasure": 0.3333333333333333,
+        "bertscore_f1": 0.8426727652549744
+      },
+      {
+        "sample_id": "python_003343",
+        "func_name": "",
+        "combined_score": 0.3676174533600886,
+        "bleu": 0.016734480530603443,
+        "rougeL_fmeasure": 0.2666666666666667,
+        "bertscore_f1": 0.8194512128829956
+      },
+      {
+        "sample_id": "python_003730",
+        "func_name": "",
+        "combined_score": 0.40484895184778286,
+        "bleu": 0.012021577610863726,
+        "rougeL_fmeasure": 0.3333333333333333,
+        "bertscore_f1": 0.8691919445991516
+      },
+      {
+        "sample_id": "python_003790",
+        "func_name": "",
+        "combined_score": 0.3764896171434969,
+        "bleu": 0.009849349468888718,
+        "rougeL_fmeasure": 0.22222222222222218,
+        "bertscore_f1": 0.8973972797393799
+      },
+      {
+        "sample_id": "python_003970",
+        "func_name": "",
+        "combined_score": 0.43642838597357675,
+        "bleu": 0.024048179389846543,
+        "rougeL_fmeasure": 0.39999999999999997,
+        "bertscore_f1": 0.8852369785308838
+      },
+      {
+        "sample_id": "python_004465",
+        "func_name": "",
+        "combined_score": 0.35566993214530657,
+        "bleu": 0.0265400079454621,
+        "rougeL_fmeasure": 0.19148936170212766,
+        "bertscore_f1": 0.8489804267883301
+      },
+      {
+        "sample_id": "python_004544",
+        "func_name": "",
+        "combined_score": 0.3986013591163395,
+        "bleu": 0.021847844937497602,
+        "rougeL_fmeasure": 0.2857142857142857,
+        "bertscore_f1": 0.8882419466972351
+      }
+    ]
+  },
+  "javascript": {
+    "num_selected": 20,
+    "samples": [
+      {
+        "sample_id": "javascript_000117",
+        "func_name": "",
+        "combined_score": 0.3612620507133813,
+        "bleu": 0.007511251053510192,
+        "rougeL_fmeasure": 0.2181818181818182,
+        "bertscore_f1": 0.8580930829048157
+      },
+      {
+        "sample_id": "javascript_000136",
+        "func_name": "",
+        "combined_score": 0.366750097592686,
+        "bleu": 0.022608614921612636,
+        "rougeL_fmeasure": 0.20000000000000004,
+        "bertscore_f1": 0.8776416778564453
+      },
+      {
+        "sample_id": "javascript_000383",
+        "func_name": "",
+        "combined_score": 0.32451914171087365,
+        "bleu": 0.00885154189240778,
+        "rougeL_fmeasure": 0.12244897959183675,
+        "bertscore_f1": 0.8422569036483765
+      },
+      {
+        "sample_id": "javascript_000630",
+        "func_name": "",
+        "combined_score": 0.32797211031638795,
+        "bleu": 0.011290300504064942,
+        "rougeL_fmeasure": 0.125,
+        "bertscore_f1": 0.8476260304450989
+      },
+      {
+        "sample_id": "javascript_000713",
+        "func_name": "",
+        "combined_score": 0.35670407256175934,
+        "bleu": 0.007425868202031369,
+        "rougeL_fmeasure": 0.21276595744680854,
+        "bertscore_f1": 0.849920392036438
+      },
+      {
+        "sample_id": "javascript_000830",
+        "func_name": "",
+        "combined_score": 0.32175548064131365,
+        "bleu": 0.006244385951234721,
+        "rougeL_fmeasure": 0.13636363636363638,
+        "bertscore_f1": 0.8226584196090698
+      },
+      {
+        "sample_id": "javascript_000844",
+        "func_name": "",
+        "combined_score": 0.3317731978871669,
+        "bleu": 0.006244385951234721,
+        "rougeL_fmeasure": 0.15,
+        "bertscore_f1": 0.8390752077102661
+      },
+      {
+        "sample_id": "javascript_000960",
+        "func_name": "",
+        "combined_score": 0.3611832616266097,
+        "bleu": 0.015021239977027565,
+        "rougeL_fmeasure": 0.19999999999999998,
+        "bertscore_f1": 0.8685285449028015
+      },
+      {
+        "sample_id": "javascript_001721",
+        "func_name": "",
+        "combined_score": 0.317139106273056,
+        "bleu": 0.01435314135902754,
+        "rougeL_fmeasure": 0.11111111111111112,
+        "bertscore_f1": 0.8259530663490295
+      },
+      {
+        "sample_id": "javascript_001928",
+        "func_name": "",
+        "combined_score": 0.3272146494315081,
+        "bleu": 0.006081389695809871,
+        "rougeL_fmeasure": 0.136986301369863,
+        "bertscore_f1": 0.8385762572288513
+      },
+      {
+        "sample_id": "javascript_002182",
+        "func_name": "",
+        "combined_score": 0.31920242245120395,
+        "bleu": 0.0072658577559704465,
+        "rougeL_fmeasure": 0.10256410256410255,
+        "bertscore_f1": 0.8477773070335388
+      },
+      {
+        "sample_id": "javascript_002651",
+        "func_name": "",
+        "combined_score": 0.3957185661031703,
+        "bleu": 0.06418919953889857,
+        "rougeL_fmeasure": 0.25531914893617025,
+        "bertscore_f1": 0.8676473498344421
+      },
+      {
+        "sample_id": "javascript_002734",
+        "func_name": "",
+        "combined_score": 0.4067314032751576,
+        "bleu": 0.0509105736208647,
+        "rougeL_fmeasure": 0.3116883116883117,
+        "bertscore_f1": 0.8575953245162964
+      },
+      {
+        "sample_id": "javascript_002788",
+        "func_name": "",
+        "combined_score": 0.3215973244552373,
+        "bleu": 0.00913442366656447,
+        "rougeL_fmeasure": 0.1333333333333333,
+        "bertscore_f1": 0.8223242163658142
+      },
+      {
+        "sample_id": "javascript_002810",
+        "func_name": "",
+        "combined_score": 0.4333971010388484,
+        "bleu": 0.0320123999769906,
+        "rougeL_fmeasure": 0.3846153846153846,
+        "bertscore_f1": 0.8835635185241699
+      },
+      {
+        "sample_id": "javascript_004392",
+        "func_name": "",
+        "combined_score": 0.2924413141368656,
+        "bleu": 0.005648892151960285,
+        "rougeL_fmeasure": 0.1,
+        "bertscore_f1": 0.7716750502586365
+      },
+      {
+        "sample_id": "javascript_004426",
+        "func_name": "",
+        "combined_score": 0.335650776127346,
+        "bleu": 0.011956869558159541,
+        "rougeL_fmeasure": 0.17073170731707316,
+        "bertscore_f1": 0.8242637515068054
+      },
+      {
+        "sample_id": "javascript_004465",
+        "func_name": "",
+        "combined_score": 0.3757813190125503,
+        "bleu": 0.014761667142304912,
+        "rougeL_fmeasure": 0.32558139534883723,
+        "bertscore_f1": 0.7870008945465088
+      },
+      {
+        "sample_id": "javascript_004699",
+        "func_name": "",
+        "combined_score": 0.2945789111829287,
+        "bleu": 0.009641902768291676,
+        "rougeL_fmeasure": 0.048780487804878044,
+        "bertscore_f1": 0.8253143429756165
+      },
+      {
+        "sample_id": "javascript_004924",
+        "func_name": "",
+        "combined_score": 0.33160927077492347,
+        "bleu": 0.010331208012220438,
+        "rougeL_fmeasure": 0.13636363636363635,
+        "bertscore_f1": 0.8481329679489136
+      }
+    ]
+  },
+  "java": {
+    "num_selected": 20,
+    "samples": [
+      {
+        "sample_id": "java_000202",
+        "func_name": "",
+        "combined_score": 0.4204730931068006,
+        "bleu": 0.055567822622152444,
+        "rougeL_fmeasure": 0.3529411764705882,
+        "bertscore_f1": 0.8529102802276611
+      },
+      {
+        "sample_id": "java_000348",
+        "func_name": "",
+        "combined_score": 0.4117073847725732,
+        "bleu": 0.01300232255607095,
+        "rougeL_fmeasure": 0.3255813953488372,
+        "bertscore_f1": 0.8965384364128113
+      },
+      {
+        "sample_id": "java_000400",
+        "func_name": "",
+        "combined_score": 0.4880602057840142,
+        "bleu": 0.13102495978815187,
+        "rougeL_fmeasure": 0.4285714285714286,
+        "bertscore_f1": 0.9045842289924622
+      },
+      {
+        "sample_id": "java_000442",
+        "func_name": "",
+        "combined_score": 0.29286406570010715,
+        "bleu": 0.0,
+        "rougeL_fmeasure": 0.06666666666666667,
+        "bertscore_f1": 0.8119255304336548
+      },
+      {
+        "sample_id": "java_001418",
+        "func_name": "",
+        "combined_score": 0.3778529312912709,
+        "bleu": 0.01619881476296115,
+        "rougeL_fmeasure": 0.2456140350877193,
+        "bertscore_f1": 0.8717459440231323
+      },
+      {
+        "sample_id": "java_001427",
+        "func_name": "",
+        "combined_score": 0.37079540878186695,
+        "bleu": 0.008839374326825921,
+        "rougeL_fmeasure": 0.24390243902439024,
+        "bertscore_f1": 0.8596444129943848
+      },
+      {
+        "sample_id": "java_001691",
+        "func_name": "",
+        "combined_score": 0.3720081468481085,
+        "bleu": 0.0072658577559704465,
+        "rougeL_fmeasure": 0.23529411764705882,
+        "bertscore_f1": 0.8734644651412964
+      },
+      {
+        "sample_id": "java_001856",
+        "func_name": "",
+        "combined_score": 0.2952945550282796,
+        "bleu": 0.0,
+        "rougeL_fmeasure": 0.09999999999999999,
+        "bertscore_f1": 0.7858836650848389
+      },
+      {
+        "sample_id": "java_001983",
+        "func_name": "",
+        "combined_score": 0.39122217355895206,
+        "bleu": 0.030310598305122814,
+        "rougeL_fmeasure": 0.27450980392156865,
+        "bertscore_f1": 0.8688461184501648
+      },
+      {
+        "sample_id": "java_002279",
+        "func_name": "",
+        "combined_score": 0.3895304098305153,
+        "bleu": 0.014614031921776127,
+        "rougeL_fmeasure": 0.27027027027027023,
+        "bertscore_f1": 0.8837069272994995
+      },
+      {
+        "sample_id": "java_002354",
+        "func_name": "",
+        "combined_score": 0.40409697797788474,
+        "bleu": 0.021377723941583868,
+        "rougeL_fmeasure": 0.3225806451612903,
+        "bertscore_f1": 0.86833256483078
+      },
+      {
+        "sample_id": "java_002480",
+        "func_name": "",
+        "combined_score": 0.3637124804286522,
+        "bleu": 0.008640609739997756,
+        "rougeL_fmeasure": 0.21621621621621623,
+        "bertscore_f1": 0.8662806153297424
+      },
+      {
+        "sample_id": "java_002646",
+        "func_name": "",
+        "combined_score": 0.30178584215063803,
+        "bleu": 0.008282282660969604,
+        "rougeL_fmeasure": 0.13333333333333333,
+        "bertscore_f1": 0.7637419104576111
+      },
+      {
+        "sample_id": "java_002821",
+        "func_name": "",
+        "combined_score": 0.2964983792865978,
+        "bleu": 0.0,
+        "rougeL_fmeasure": 0.0588235294117647,
+        "bertscore_f1": 0.8306716084480286
+      },
+      {
+        "sample_id": "java_003148",
+        "func_name": "",
+        "combined_score": 0.2892635346488263,
+        "bleu": 0.006510755202591488,
+        "rougeL_fmeasure": 0.05882352941176471,
+        "bertscore_f1": 0.8024563193321228
+      },
+      {
+        "sample_id": "java_003299",
+        "func_name": "",
+        "combined_score": 0.3684358522855729,
+        "bleu": 0.018727302041877184,
+        "rougeL_fmeasure": 0.22727272727272724,
+        "bertscore_f1": 0.8593075275421143
+      },
+      {
+        "sample_id": "java_003606",
+        "func_name": "",
+        "combined_score": 0.4292752102561526,
+        "bleu": 0.05983790078367692,
+        "rougeL_fmeasure": 0.34782608695652173,
+        "bertscore_f1": 0.8801616430282593
+      },
+      {
+        "sample_id": "java_003755",
+        "func_name": "",
+        "combined_score": 0.3348757659756123,
+        "bleu": 0.017198647919427434,
+        "rougeL_fmeasure": 0.13559322033898305,
+        "bertscore_f1": 0.8518354296684265
+      },
+      {
+        "sample_id": "java_004855",
+        "func_name": "",
+        "combined_score": 0.34288533734015925,
+        "bleu": 0.00791999320384778,
+        "rougeL_fmeasure": 0.16666666666666666,
+        "bertscore_f1": 0.8540693521499634
+      },
+      {
+        "sample_id": "java_004861",
+        "func_name": "",
+        "combined_score": 0.2840330517653263,
+        "bleu": 0.0,
+        "rougeL_fmeasure": 0.03636363636363636,
+        "bertscore_f1": 0.8157355189323425
+      }
+    ]
+  },
+  "total_selected": 60
+}

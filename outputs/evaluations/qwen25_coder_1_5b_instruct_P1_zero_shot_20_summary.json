@@ -1,0 +1,12 @@
+{
+  "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_20.jsonl",
+  "num_samples": 20,
+  "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "prompt_template_id": "P1_zero_shot",
+  "mean_latency_seconds": 19.24763,
+  "mean_generated_word_count": 76.45,
+  "mean_rouge1_fmeasure": 0.43722469046742174,
+  "mean_rouge2_fmeasure": 0.40704123952634824,
+  "mean_rougeL_fmeasure": 0.43430861627397527,
+  "mean_bertscore_f1": 0.8812956273555755
+}

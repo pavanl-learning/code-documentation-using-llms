@@ -1,0 +1,57 @@
+{
+  "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_balanced_300_ZS.jsonl",
+  "num_samples": 300,
+  "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "prompt_template_id": "ZS",
+  "mean_latency_seconds": 124.140569,
+  "mean_generated_word_count": 87.93333333333334,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.009125660482296901,
+  "mean_rouge1_fmeasure": 0.1929132906926596,
+  "mean_rouge2_fmeasure": 0.049784313292333286,
+  "mean_rougeL_fmeasure": 0.14154574025614572,
+  "mean_bertscore_f1": 0.8341630333662033,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "java": {
+      "num_samples": 100,
+      "mean_latency_seconds": 21.178893,
+      "mean_generated_word_count": 84.74,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.010799504735419841,
+      "mean_rouge1_fmeasure": 0.2212293866133873,
+      "mean_rouge2_fmeasure": 0.06219828610428663,
+      "mean_rougeL_fmeasure": 0.1600523079672611,
+      "mean_bertscore_f1": 0.8374871653318405,
+      "num_bertscore_skipped": 0
+    },
+    "javascript": {
+      "num_samples": 100,
+      "mean_latency_seconds": 20.768622,
+      "mean_generated_word_count": 85.63,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.00872960676603124,
+      "mean_rouge1_fmeasure": 0.1712079049613017,
+      "mean_rouge2_fmeasure": 0.037167081474289265,
+      "mean_rougeL_fmeasure": 0.12660336945922127,
+      "mean_bertscore_f1": 0.8253415447473526,
+      "num_bertscore_skipped": 0
+    },
+    "python": {
+      "num_samples": 100,
+      "mean_latency_seconds": 330.474192,
+      "mean_generated_word_count": 93.43,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.007847869945439623,
+      "mean_rouge1_fmeasure": 0.18630258050328982,
+      "mean_rouge2_fmeasure": 0.04998757229842397,
+      "mean_rougeL_fmeasure": 0.13798154334195478,
+      "mean_bertscore_f1": 0.8396603900194168,
+      "num_bertscore_skipped": 0
+    }
+  }
+}

@@ -1,0 +1,650 @@
+[
+  {
+    "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_100_v1.jsonl",
+    "sample_size": 100,
+    "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "prompt_template_id": "ZS",
+    "num_samples": 100,
+    "code_grounded": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_100_v1.jsonl",
+      "source_file": "data/processed/prompted_shots/P1_zero_shot_python_400_ZS.jsonl",
+      "num_samples": 100,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "samples_with_code": 14,
+      "samples_with_parse_failures": 86,
+      "samples_with_expected_parameters": 9,
+      "samples_with_expected_return": 7,
+      "samples_with_expected_exceptions": 1,
+      "mean_parameter_coverage": 0.6666666666666666,
+      "mean_return_coverage": 0.2857142857142857,
+      "mean_exception_coverage": 0.0,
+      "mean_omission_rate": 0.46153846153846156,
+      "hallucination_sample_rate": 0.07,
+      "mean_hallucination_count": 0.07,
+      "per_language": {
+        "python": {
+          "num_samples": 100,
+          "samples_with_code": 14,
+          "samples_with_parse_failures": 86,
+          "samples_with_expected_parameters": 9,
+          "samples_with_expected_return": 7,
+          "samples_with_expected_exceptions": 1,
+          "mean_parameter_coverage": 0.6666666666666666,
+          "mean_return_coverage": 0.2857142857142857,
+          "mean_exception_coverage": 0.0,
+          "mean_omission_rate": 0.46153846153846156,
+          "hallucination_sample_rate": 0.07,
+          "mean_hallucination_count": 0.07
+        }
+      }
+    },
+    "lexical": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_100_v1.jsonl",
+      "num_samples": 100,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "mean_latency_seconds": 19.639685,
+      "mean_generated_word_count": 35.23,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.014771888227002051,
+      "mean_rouge1_fmeasure": 0.26899895980454447,
+      "mean_rouge2_fmeasure": 0.07139166269051124,
+      "mean_rougeL_fmeasure": 0.20275084711857286,
+      "mean_bertscore_f1": 0.852726418375969,
+      "num_bertscore_skipped": 0,
+      "per_language": {
+        "python": {
+          "num_samples": 100,
+          "mean_latency_seconds": 19.639685,
+          "mean_generated_word_count": 35.23,
+          "exact_match_accuracy": 0,
+          "normalized_exact_match_accuracy": 0,
+          "mean_bleu": 0.014771888227002051,
+          "mean_rouge1_fmeasure": 0.26899895980454447,
+          "mean_rouge2_fmeasure": 0.07139166269051124,
+          "mean_rougeL_fmeasure": 0.20275084711857286,
+          "mean_bertscore_f1": 0.852726418375969,
+          "num_bertscore_skipped": 0
+        }
+      }
+    }
+  },
+  {
+    "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_200_v1.jsonl",
+    "sample_size": 200,
+    "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "prompt_template_id": "ZS",
+    "num_samples": 200,
+    "code_grounded": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_200_v1.jsonl",
+      "source_file": "data/processed/prompted_shots/P1_zero_shot_python_400_ZS.jsonl",
+      "num_samples": 200,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "samples_with_code": 22,
+      "samples_with_parse_failures": 178,
+      "samples_with_expected_parameters": 13,
+      "samples_with_expected_return": 12,
+      "samples_with_expected_exceptions": 3,
+      "mean_parameter_coverage": 0.6474358974358975,
+      "mean_return_coverage": 0.4166666666666667,
+      "mean_exception_coverage": 0.0,
+      "mean_omission_rate": 0.45588972431077696,
+      "hallucination_sample_rate": 0.045,
+      "mean_hallucination_count": 0.055,
+      "per_language": {
+        "python": {
+          "num_samples": 200,
+          "samples_with_code": 22,
+          "samples_with_parse_failures": 178,
+          "samples_with_expected_parameters": 13,
+          "samples_with_expected_return": 12,
+          "samples_with_expected_exceptions": 3,
+          "mean_parameter_coverage": 0.6474358974358975,
+          "mean_return_coverage": 0.4166666666666667,
+          "mean_exception_coverage": 0.0,
+          "mean_omission_rate": 0.45588972431077696,
+          "hallucination_sample_rate": 0.045,
+          "mean_hallucination_count": 0.055
+        }
+      }
+    },
+    "lexical": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_200_v1.jsonl",
+      "num_samples": 200,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "mean_latency_seconds": 22.40895,
+      "mean_generated_word_count": 34.92,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.014614902578878671,
+      "mean_rouge1_fmeasure": 0.26871517513656745,
+      "mean_rouge2_fmeasure": 0.06871025904392335,
+      "mean_rougeL_fmeasure": 0.19831116403918705,
+      "mean_bertscore_f1": 0.8525920683145523,
+      "num_bertscore_skipped": 0,
+      "per_language": {
+        "python": {
+          "num_samples": 200,
+          "mean_latency_seconds": 22.40895,
+          "mean_generated_word_count": 34.92,
+          "exact_match_accuracy": 0,
+          "normalized_exact_match_accuracy": 0,
+          "mean_bleu": 0.014614902578878671,
+          "mean_rouge1_fmeasure": 0.26871517513656745,
+          "mean_rouge2_fmeasure": 0.06871025904392335,
+          "mean_rougeL_fmeasure": 0.19831116403918705,
+          "mean_bertscore_f1": 0.8525920683145523,
+          "num_bertscore_skipped": 0
+        }
+      }
+    }
+  },
+  {
+    "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_300_ZS_v3.jsonl",
+    "sample_size": 300,
+    "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "prompt_template_id": "ZS",
+    "num_samples": 300,
+    "code_grounded": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_300_ZS_v3.jsonl",
+      "source_file": "data/processed/prompted_shots/P1_zero_shot_python_400_ZS.jsonl",
+      "num_samples": 300,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "samples_with_code": 32,
+      "samples_with_parse_failures": 268,
+      "samples_with_expected_parameters": 19,
+      "samples_with_expected_return": 20,
+      "samples_with_expected_exceptions": 6,
+      "mean_parameter_coverage": 0.5745614035087719,
+      "mean_return_coverage": 0.45,
+      "mean_exception_coverage": 0.0,
+      "mean_omission_rate": 0.5147108843537415,
+      "hallucination_sample_rate": 0.05,
+      "mean_hallucination_count": 0.056666666666666664,
+      "per_language": {
+        "python": {
+          "num_samples": 300,
+          "samples_with_code": 32,
+          "samples_with_parse_failures": 268,
+          "samples_with_expected_parameters": 19,
+          "samples_with_expected_return": 20,
+          "samples_with_expected_exceptions": 6,
+          "mean_parameter_coverage": 0.5745614035087719,
+          "mean_return_coverage": 0.45,
+          "mean_exception_coverage": 0.0,
+          "mean_omission_rate": 0.5147108843537415,
+          "hallucination_sample_rate": 0.05,
+          "mean_hallucination_count": 0.056666666666666664
+        }
+      }
+    },
+    "lexical": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_300_ZS_v3.jsonl",
+      "num_samples": 300,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "mean_latency_seconds": 22.107243,
+      "mean_generated_word_count": 35.21333333333333,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.014079448208519762,
+      "mean_rouge1_fmeasure": 0.2640858574880545,
+      "mean_rouge2_fmeasure": 0.066087310764029,
+      "mean_rougeL_fmeasure": 0.19659721488517137,
+      "mean_bertscore_f1": 0.8510083129008611,
+      "num_bertscore_skipped": 0,
+      "per_language": {
+        "python": {
+          "num_samples": 300,
+          "mean_latency_seconds": 22.107243,
+          "mean_generated_word_count": 35.21333333333333,
+          "exact_match_accuracy": 0,
+          "normalized_exact_match_accuracy": 0,
+          "mean_bleu": 0.014079448208519762,
+          "mean_rouge1_fmeasure": 0.2640858574880545,
+          "mean_rouge2_fmeasure": 0.066087310764029,
+          "mean_rougeL_fmeasure": 0.19659721488517137,
+          "mean_bertscore_f1": 0.8510083129008611,
+          "num_bertscore_skipped": 0
+        }
+      }
+    }
+  },
+  {
+    "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_400_v1.jsonl",
+    "sample_size": 400,
+    "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "prompt_template_id": "ZS",
+    "num_samples": 400,
+    "code_grounded": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_400_v1.jsonl",
+      "source_file": "data/processed/prompted_shots/P1_zero_shot_python_400_ZS.jsonl",
+      "num_samples": 400,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "samples_with_code": 400,
+      "samples_with_parse_failures": 6,
+      "samples_with_expected_parameters": 312,
+      "samples_with_expected_return": 274,
+      "samples_with_expected_exceptions": 64,
+      "mean_parameter_coverage": 0.6123397435897436,
+      "mean_return_coverage": 0.46715328467153283,
+      "mean_exception_coverage": 0.09375,
+      "mean_omission_rate": 0.45608686012998684,
+      "hallucination_sample_rate": 0.0525,
+      "mean_hallucination_count": 0.0525,
+      "per_language": {
+        "python": {
+          "num_samples": 400,
+          "samples_with_code": 400,
+          "samples_with_parse_failures": 6,
+          "samples_with_expected_parameters": 312,
+          "samples_with_expected_return": 274,
+          "samples_with_expected_exceptions": 64,
+          "mean_parameter_coverage": 0.6123397435897436,
+          "mean_return_coverage": 0.46715328467153283,
+          "mean_exception_coverage": 0.09375,
+          "mean_omission_rate": 0.45608686012998684,
+          "hallucination_sample_rate": 0.0525,
+          "mean_hallucination_count": 0.0525
+        }
+      }
+    },
+    "lexical": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_400_v1.jsonl",
+      "num_samples": 400,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "mean_latency_seconds": 21.354232,
+      "mean_generated_word_count": 36.44,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.015146991893859617,
+      "mean_rouge1_fmeasure": 0.2703729082357953,
+      "mean_rouge2_fmeasure": 0.06692943247723239,
+      "mean_rougeL_fmeasure": 0.19970404655840696,
+      "mean_bertscore_f1": 0.8527470627427101,
+      "num_bertscore_skipped": 0,
+      "per_language": {
+        "python": {
+          "num_samples": 400,
+          "mean_latency_seconds": 21.354232,
+          "mean_generated_word_count": 36.44,
+          "exact_match_accuracy": 0,
+          "normalized_exact_match_accuracy": 0,
+          "mean_bleu": 0.015146991893859617,
+          "mean_rouge1_fmeasure": 0.2703729082357953,
+          "mean_rouge2_fmeasure": 0.06692943247723239,
+          "mean_rougeL_fmeasure": 0.19970404655840696,
+          "mean_bertscore_f1": 0.8527470627427101,
+          "num_bertscore_skipped": 0
+        }
+      }
+    }
+  },
+  {
+    "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_500_ZS_v3.jsonl",
+    "sample_size": 500,
+    "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "prompt_template_id": "ZS",
+    "num_samples": 500,
+    "code_grounded": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_500_ZS_v3.jsonl",
+      "source_file": "data/processed/prompted_shots/P1_zero_shot_python_400_ZS.jsonl",
+      "num_samples": 500,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "samples_with_code": 47,
+      "samples_with_parse_failures": 453,
+      "samples_with_expected_parameters": 31,
+      "samples_with_expected_return": 31,
+      "samples_with_expected_exceptions": 8,
+      "mean_parameter_coverage": 0.603763440860215,
+      "mean_return_coverage": 0.4838709677419355,
+      "mean_exception_coverage": 0.0,
+      "mean_omission_rate": 0.47910740053597195,
+      "hallucination_sample_rate": 0.044,
+      "mean_hallucination_count": 0.048,
+      "per_language": {
+        "python": {
+          "num_samples": 500,
+          "samples_with_code": 47,
+          "samples_with_parse_failures": 453,
+          "samples_with_expected_parameters": 31,
+          "samples_with_expected_return": 31,
+          "samples_with_expected_exceptions": 8,
+          "mean_parameter_coverage": 0.603763440860215,
+          "mean_return_coverage": 0.4838709677419355,
+          "mean_exception_coverage": 0.0,
+          "mean_omission_rate": 0.47910740053597195,
+          "hallucination_sample_rate": 0.044,
+          "mean_hallucination_count": 0.048
+        }
+      }
+    },
+    "lexical": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_500_ZS_v3.jsonl",
+      "num_samples": 500,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "mean_latency_seconds": 21.5955866,
+      "mean_generated_word_count": 35.462,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.014769019881253221,
+      "mean_rouge1_fmeasure": 0.26189687825063146,
+      "mean_rouge2_fmeasure": 0.0655630770155325,
+      "mean_rougeL_fmeasure": 0.19592792545282636,
+      "mean_bertscore_f1": 0.8503374040126801,
+      "num_bertscore_skipped": 0,
+      "per_language": {
+        "python": {
+          "num_samples": 500,
+          "mean_latency_seconds": 21.5955866,
+          "mean_generated_word_count": 35.462,
+          "exact_match_accuracy": 0,
+          "normalized_exact_match_accuracy": 0,
+          "mean_bleu": 0.014769019881253221,
+          "mean_rouge1_fmeasure": 0.26189687825063146,
+          "mean_rouge2_fmeasure": 0.0655630770155325,
+          "mean_rougeL_fmeasure": 0.19592792545282636,
+          "mean_bertscore_f1": 0.8503374040126801,
+          "num_bertscore_skipped": 0
+        }
+      }
+    }
+  },
+  {
+    "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_600_v1.jsonl",
+    "sample_size": 600,
+    "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "prompt_template_id": "ZS",
+    "num_samples": 600,
+    "code_grounded": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_600_v1.jsonl",
+      "source_file": "data/processed/prompted_shots/P1_zero_shot_python_400_ZS.jsonl",
+      "num_samples": 600,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "samples_with_code": 400,
+      "samples_with_parse_failures": 206,
+      "samples_with_expected_parameters": 312,
+      "samples_with_expected_return": 274,
+      "samples_with_expected_exceptions": 64,
+      "mean_parameter_coverage": 0.6123397435897436,
+      "mean_return_coverage": 0.46715328467153283,
+      "mean_exception_coverage": 0.09375,
+      "mean_omission_rate": 0.45608686012998684,
+      "hallucination_sample_rate": 0.055,
+      "mean_hallucination_count": 0.058333333333333334,
+      "per_language": {
+        "python": {
+          "num_samples": 600,
+          "samples_with_code": 400,
+          "samples_with_parse_failures": 206,
+          "samples_with_expected_parameters": 312,
+          "samples_with_expected_return": 274,
+          "samples_with_expected_exceptions": 64,
+          "mean_parameter_coverage": 0.6123397435897436,
+          "mean_return_coverage": 0.46715328467153283,
+          "mean_exception_coverage": 0.09375,
+          "mean_omission_rate": 0.45608686012998684,
+          "hallucination_sample_rate": 0.055,
+          "mean_hallucination_count": 0.058333333333333334
+        }
+      }
+    },
+    "lexical": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_600_v1.jsonl",
+      "num_samples": 600,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "mean_latency_seconds": 20.622652,
+      "mean_generated_word_count": 36.57833333333333,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.014711095160755864,
+      "mean_rouge1_fmeasure": 0.2665581420687603,
+      "mean_rouge2_fmeasure": 0.06557372874959105,
+      "mean_rougeL_fmeasure": 0.19759375184940067,
+      "mean_bertscore_f1": 0.852010081410408,
+      "num_bertscore_skipped": 0,
+      "per_language": {
+        "python": {
+          "num_samples": 600,
+          "mean_latency_seconds": 20.622652,
+          "mean_generated_word_count": 36.57833333333333,
+          "exact_match_accuracy": 0,
+          "normalized_exact_match_accuracy": 0,
+          "mean_bleu": 0.014711095160755864,
+          "mean_rouge1_fmeasure": 0.2665581420687603,
+          "mean_rouge2_fmeasure": 0.06557372874959105,
+          "mean_rougeL_fmeasure": 0.19759375184940067,
+          "mean_bertscore_f1": 0.852010081410408,
+          "num_bertscore_skipped": 0
+        }
+      }
+    }
+  },
+  {
+    "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_800_v1.jsonl",
+    "sample_size": 800,
+    "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "prompt_template_id": "ZS",
+    "num_samples": 800,
+    "code_grounded": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_800_v1.jsonl",
+      "source_file": "data/processed/prompted_shots/P1_zero_shot_python_400_ZS.jsonl",
+      "num_samples": 800,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "samples_with_code": 400,
+      "samples_with_parse_failures": 406,
+      "samples_with_expected_parameters": 312,
+      "samples_with_expected_return": 274,
+      "samples_with_expected_exceptions": 64,
+      "mean_parameter_coverage": 0.6123397435897436,
+      "mean_return_coverage": 0.46715328467153283,
+      "mean_exception_coverage": 0.09375,
+      "mean_omission_rate": 0.45608686012998684,
+      "hallucination_sample_rate": 0.05125,
+      "mean_hallucination_count": 0.0575,
+      "per_language": {
+        "python": {
+          "num_samples": 800,
+          "samples_with_code": 400,
+          "samples_with_parse_failures": 406,
+          "samples_with_expected_parameters": 312,
+          "samples_with_expected_return": 274,
+          "samples_with_expected_exceptions": 64,
+          "mean_parameter_coverage": 0.6123397435897436,
+          "mean_return_coverage": 0.46715328467153283,
+          "mean_exception_coverage": 0.09375,
+          "mean_omission_rate": 0.45608686012998684,
+          "hallucination_sample_rate": 0.05125,
+          "mean_hallucination_count": 0.0575
+        }
+      }
+    },
+    "lexical": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_800_v1.jsonl",
+      "num_samples": 800,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "mean_latency_seconds": 20.698221125,
+      "mean_generated_word_count": 36.5275,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.014750802458486891,
+      "mean_rouge1_fmeasure": 0.2692208560049888,
+      "mean_rouge2_fmeasure": 0.06716940975946649,
+      "mean_rougeL_fmeasure": 0.19998641585952517,
+      "mean_bertscore_f1": 0.8528075683861971,
+      "num_bertscore_skipped": 0,
+      "per_language": {
+        "python": {
+          "num_samples": 800,
+          "mean_latency_seconds": 20.698221125,
+          "mean_generated_word_count": 36.5275,
+          "exact_match_accuracy": 0,
+          "normalized_exact_match_accuracy": 0,
+          "mean_bleu": 0.014750802458486891,
+          "mean_rouge1_fmeasure": 0.2692208560049888,
+          "mean_rouge2_fmeasure": 0.06716940975946649,
+          "mean_rougeL_fmeasure": 0.19998641585952517,
+          "mean_bertscore_f1": 0.8528075683861971,
+          "num_bertscore_skipped": 0
+        }
+      }
+    }
+  },
+  {
+    "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_1000_ZS_v3.jsonl",
+    "sample_size": 1000,
+    "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "prompt_template_id": "ZS",
+    "num_samples": 1000,
+    "code_grounded": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_1000_ZS_v3.jsonl",
+      "source_file": "data/processed/prompted_shots/P1_zero_shot_python_400_ZS.jsonl",
+      "num_samples": 1000,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "samples_with_code": 400,
+      "samples_with_parse_failures": 606,
+      "samples_with_expected_parameters": 312,
+      "samples_with_expected_return": 274,
+      "samples_with_expected_exceptions": 64,
+      "mean_parameter_coverage": 0.6123397435897436,
+      "mean_return_coverage": 0.46715328467153283,
+      "mean_exception_coverage": 0.09375,
+      "mean_omission_rate": 0.45608686012998684,
+      "hallucination_sample_rate": 0.055,
+      "mean_hallucination_count": 0.063,
+      "per_language": {
+        "python": {
+          "num_samples": 1000,
+          "samples_with_code": 400,
+          "samples_with_parse_failures": 606,
+          "samples_with_expected_parameters": 312,
+          "samples_with_expected_return": 274,
+          "samples_with_expected_exceptions": 64,
+          "mean_parameter_coverage": 0.6123397435897436,
+          "mean_return_coverage": 0.46715328467153283,
+          "mean_exception_coverage": 0.09375,
+          "mean_omission_rate": 0.45608686012998684,
+          "hallucination_sample_rate": 0.055,
+          "mean_hallucination_count": 0.063
+        }
+      }
+    },
+    "lexical": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_1000_ZS_v3.jsonl",
+      "num_samples": 1000,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "mean_latency_seconds": 23.1591501,
+      "mean_generated_word_count": 36.483,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.014997778019930628,
+      "mean_rouge1_fmeasure": 0.2683611240764377,
+      "mean_rouge2_fmeasure": 0.0677388153159442,
+      "mean_rougeL_fmeasure": 0.19957280850611836,
+      "mean_bertscore_f1": 0.8528289360404014,
+      "num_bertscore_skipped": 0,
+      "per_language": {
+        "python": {
+          "num_samples": 1000,
+          "mean_latency_seconds": 23.1591501,
+          "mean_generated_word_count": 36.483,
+          "exact_match_accuracy": 0,
+          "normalized_exact_match_accuracy": 0,
+          "mean_bleu": 0.014997778019930628,
+          "mean_rouge1_fmeasure": 0.2683611240764377,
+          "mean_rouge2_fmeasure": 0.0677388153159442,
+          "mean_rougeL_fmeasure": 0.19957280850611836,
+          "mean_bertscore_f1": 0.8528289360404014,
+          "num_bertscore_skipped": 0
+        }
+      }
+    }
+  },
+  {
+    "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_1200_v1.jsonl",
+    "sample_size": 1200,
+    "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "prompt_template_id": "ZS",
+    "num_samples": 1200,
+    "code_grounded": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_1200_v1.jsonl",
+      "source_file": "data/processed/prompted_shots/P1_zero_shot_python_400_ZS.jsonl",
+      "num_samples": 1200,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "samples_with_code": 113,
+      "samples_with_parse_failures": 1088,
+      "samples_with_expected_parameters": 81,
+      "samples_with_expected_return": 76,
+      "samples_with_expected_exceptions": 21,
+      "mean_parameter_coverage": 0.6425925925925926,
+      "mean_return_coverage": 0.4473684210526316,
+      "mean_exception_coverage": 0.09523809523809523,
+      "mean_omission_rate": 0.4628767066267066,
+      "hallucination_sample_rate": 0.0425,
+      "mean_hallucination_count": 0.045,
+      "per_language": {
+        "python": {
+          "num_samples": 1200,
+          "samples_with_code": 113,
+          "samples_with_parse_failures": 1088,
+          "samples_with_expected_parameters": 81,
+          "samples_with_expected_return": 76,
+          "samples_with_expected_exceptions": 21,
+          "mean_parameter_coverage": 0.6425925925925926,
+          "mean_return_coverage": 0.4473684210526316,
+          "mean_exception_coverage": 0.09523809523809523,
+          "mean_omission_rate": 0.4628767066267066,
+          "hallucination_sample_rate": 0.0425,
+          "mean_hallucination_count": 0.045
+        }
+      }
+    },
+    "lexical": {
+      "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_1200_v1.jsonl",
+      "num_samples": 1200,
+      "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "prompt_template_id": "ZS",
+      "mean_latency_seconds": 25.542277833333333,
+      "mean_generated_word_count": 35.865,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.0159167015887823,
+      "mean_rouge1_fmeasure": 0.2693950581416985,
+      "mean_rouge2_fmeasure": 0.06914321738844607,
+      "mean_rougeL_fmeasure": 0.2016435025475695,
+      "mean_bertscore_f1": 0.8519127116600672,
+      "num_bertscore_skipped": 0,
+      "per_language": {
+        "python": {
+          "num_samples": 1200,
+          "mean_latency_seconds": 25.542277833333333,
+          "mean_generated_word_count": 35.865,
+          "exact_match_accuracy": 0,
+          "normalized_exact_match_accuracy": 0,
+          "mean_bleu": 0.0159167015887823,
+          "mean_rouge1_fmeasure": 0.2693950581416985,
+          "mean_rouge2_fmeasure": 0.06914321738844607,
+          "mean_rougeL_fmeasure": 0.2016435025475695,
+          "mean_bertscore_f1": 0.8519127116600672,
+          "num_bertscore_skipped": 0
+        }
+      }
+    }
+  }
+]

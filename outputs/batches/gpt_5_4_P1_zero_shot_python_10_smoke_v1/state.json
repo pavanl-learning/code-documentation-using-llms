@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-04-17T02:35:56.840118+00:00",
+  "updated_at": "2026-04-17T02:38:06.065291+00:00",
+  "input_file": "data/processed/prompted_shots/P1_zero_shot_python_10_ZS.jsonl",
+  "output_file": "outputs/raw_generations/commercial/gpt_5_4_P1_zero_shot_python_10_smoke_v1.jsonl",
+  "model": "gpt-5.4",
+  "max_output_tokens": 160,
+  "reasoning_effort": "none",
+  "poll_interval": 60,
+  "output_retention_days": 7,
+  "openai": {
+    "input_file_id": "file-FKrWkCP2aa3C241p7Biyvp",
+    "batch_id": "batch_69e19c904628819092d12b8d2f6c3643",
+    "batch_status": "completed",
+    "output_file_id": "file-EaBknk4yuazKAVD1Q1TpVK",
+    "error_file_id": null
+  },
+  "stats": {
+    "source_rows": 10,
+    "normalized_rows_written": 10,
+    "normalized_rows_failed": 0
+  }
+}

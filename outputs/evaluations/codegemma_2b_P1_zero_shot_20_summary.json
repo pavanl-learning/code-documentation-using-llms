@@ -1,0 +1,13 @@
+{
+  "input_file": "outputs/raw_generations/open-source/codegemma_2b_P1_zero_shot_20.jsonl",
+  "num_samples": 20,
+  "model_name": "google/codegemma-2b",
+  "prompt_template_id": "P1_zero_shot",
+  "mean_latency_seconds": 12.955820000000001,
+  "mean_generated_word_count": 1,
+  "mean_rouge1_fmeasure": 0.017959102934994933,
+  "mean_rouge2_fmeasure": 0.0,
+  "mean_rougeL_fmeasure": 0.017959102934994933,
+  "mean_bertscore_f1": 0.7974751919507981,
+  "num_bertscore_skipped": 0
+}

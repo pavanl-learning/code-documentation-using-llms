@@ -1,0 +1,31 @@
+{
+  "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_few_shot_python_200_t02_p09_k50_v1.jsonl",
+  "num_samples": 179,
+  "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "prompt_template_id": "FS",
+  "mean_latency_seconds": 44.940351955307264,
+  "mean_generated_word_count": 26.972067039106147,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.02516045470026437,
+  "mean_rouge1_fmeasure": 0.28582325952100457,
+  "mean_rouge2_fmeasure": 0.08118403780005383,
+  "mean_rougeL_fmeasure": 0.22873870727933365,
+  "mean_bertscore_f1": 0.8620244124748188,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "python": {
+      "num_samples": 179,
+      "mean_latency_seconds": 44.940351955307264,
+      "mean_generated_word_count": 26.972067039106147,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.02516045470026437,
+      "mean_rouge1_fmeasure": 0.28582325952100457,
+      "mean_rouge2_fmeasure": 0.08118403780005383,
+      "mean_rougeL_fmeasure": 0.22873870727933365,
+      "mean_bertscore_f1": 0.8620244124748188,
+      "num_bertscore_skipped": 0
+    }
+  }
+}

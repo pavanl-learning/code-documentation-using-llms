@@ -1,0 +1,12 @@
+{
+  "input_file": "outputs/raw_generations/open-source/qwen25_1_5b_instruct_P2_structured.jsonl",
+  "num_samples": 5,
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "prompt_template_id": "P2_structured",
+  "mean_latency_seconds": 25.132839999999998,
+  "mean_generated_word_count": 129,
+  "mean_rouge1_fmeasure": 0.21258865090760387,
+  "mean_rouge2_fmeasure": 0.14018225238813475,
+  "mean_rougeL_fmeasure": 0.1884715105113937,
+  "mean_bertscore_f1": 0.8472152829170227
+}

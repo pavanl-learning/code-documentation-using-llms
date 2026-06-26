@@ -1,0 +1,34 @@
+{
+  "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_one_shot_python_200_greedy_v1.jsonl",
+  "source_file": "data/processed/prompted_shots/P1_one_shot_python_400.jsonl",
+  "num_samples": 200,
+  "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "prompt_template_id": "OS",
+  "samples_with_code": 22,
+  "samples_with_parse_failures": 178,
+  "samples_with_expected_parameters": 13,
+  "samples_with_expected_return": 12,
+  "samples_with_expected_exceptions": 3,
+  "mean_parameter_coverage": 0.641025641025641,
+  "mean_return_coverage": 0.16666666666666666,
+  "mean_exception_coverage": 0.0,
+  "mean_omission_rate": 0.5804511278195489,
+  "hallucination_sample_rate": 0.02,
+  "mean_hallucination_count": 0.03,
+  "per_language": {
+    "python": {
+      "num_samples": 200,
+      "samples_with_code": 22,
+      "samples_with_parse_failures": 178,
+      "samples_with_expected_parameters": 13,
+      "samples_with_expected_return": 12,
+      "samples_with_expected_exceptions": 3,
+      "mean_parameter_coverage": 0.641025641025641,
+      "mean_return_coverage": 0.16666666666666666,
+      "mean_exception_coverage": 0.0,
+      "mean_omission_rate": 0.5804511278195489,
+      "hallucination_sample_rate": 0.02,
+      "mean_hallucination_count": 0.03
+    }
+  }
+}

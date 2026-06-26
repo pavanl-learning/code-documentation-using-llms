@@ -1,0 +1,45 @@
+========================================
+Input:  outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_100_v1.jsonl
+Rows:   100
+Output: outputs/evaluation-and-correctness-may2026/saturation_experiment/qwen25_coder_1_5b_instruct_P1_zero_shot_python_100_v1
+========================================
+========================================
+Input:  outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_200_v1.jsonl
+Rows:   200
+Output: outputs/evaluation-and-correctness-may2026/saturation_experiment/qwen25_coder_1_5b_instruct_P1_zero_shot_python_200_v1
+========================================
+========================================
+Input:  outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_300_ZS_v3.jsonl
+Rows:   300
+Output: outputs/evaluation-and-correctness-may2026/saturation_experiment/qwen25_coder_1_5b_instruct_P1_zero_shot_python_300_ZS_v3
+========================================
+========================================
+Input:  outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_400_v1.jsonl
+Rows:   400
+Output: outputs/evaluation-and-correctness-may2026/saturation_experiment/qwen25_coder_1_5b_instruct_P1_zero_shot_python_400_v1
+========================================
+========================================
+Input:  outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_500_ZS_v3.jsonl
+Rows:   500
+Output: outputs/evaluation-and-correctness-may2026/saturation_experiment/qwen25_coder_1_5b_instruct_P1_zero_shot_python_500_ZS_v3
+========================================
+========================================
+Input:  outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_600_v1.jsonl
+Rows:   600
+Output: outputs/evaluation-and-correctness-may2026/saturation_experiment/qwen25_coder_1_5b_instruct_P1_zero_shot_python_600_v1
+========================================
+========================================
+Input:  outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_800_v1.jsonl
+Rows:   800
+Output: outputs/evaluation-and-correctness-may2026/saturation_experiment/qwen25_coder_1_5b_instruct_P1_zero_shot_python_800_v1
+========================================
+========================================
+Input:  outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_1000_ZS_v3.jsonl
+Rows:   1000
+Output: outputs/evaluation-and-correctness-may2026/saturation_experiment/qwen25_coder_1_5b_instruct_P1_zero_shot_python_1000_ZS_v3
+========================================
+========================================
+Input:  outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_python_1200_v1.jsonl
+Rows:   1200
+Output: outputs/evaluation-and-correctness-may2026/saturation_experiment/qwen25_coder_1_5b_instruct_P1_zero_shot_python_1200_v1
+========================================

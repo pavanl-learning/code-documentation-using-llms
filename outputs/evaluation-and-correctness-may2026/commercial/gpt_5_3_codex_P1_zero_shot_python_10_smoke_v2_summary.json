@@ -1,0 +1,31 @@
+{
+  "input_file": "outputs/raw_generations/commercial/gpt_5_3_codex_P1_zero_shot_python_10_smoke_v2.jsonl",
+  "num_samples": 10,
+  "model_name": "gpt-5.3-codex",
+  "prompt_template_id": "ZS",
+  "mean_latency_seconds": 2.970325999800116,
+  "mean_generated_word_count": 32.5,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.017458953018551385,
+  "mean_rouge1_fmeasure": 0.3200465443125924,
+  "mean_rouge2_fmeasure": 0.09495928050183816,
+  "mean_rougeL_fmeasure": 0.25799960985071996,
+  "mean_bertscore_f1": 0.8649406909942627,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "python": {
+      "num_samples": 10,
+      "mean_latency_seconds": 2.970325999800116,
+      "mean_generated_word_count": 32.5,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.017458953018551385,
+      "mean_rouge1_fmeasure": 0.3200465443125924,
+      "mean_rouge2_fmeasure": 0.09495928050183816,
+      "mean_rougeL_fmeasure": 0.25799960985071996,
+      "mean_bertscore_f1": 0.8649406909942627,
+      "num_bertscore_skipped": 0
+    }
+  }
+}

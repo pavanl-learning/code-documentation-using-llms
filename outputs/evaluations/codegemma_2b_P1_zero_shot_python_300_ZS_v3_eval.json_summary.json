@@ -1,0 +1,31 @@
+{
+  "input_file": "outputs/raw_generations/open-source/codegemma_2b_P1_zero_shot_python_300_ZS_v3.jsonl",
+  "num_samples": 300,
+  "model_name": "google/codegemma-2b",
+  "prompt_template_id": "ZS",
+  "mean_latency_seconds": 25.998488,
+  "mean_generated_word_count": 18.07,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.013821915324622486,
+  "mean_rouge1_fmeasure": 0.19867787265039624,
+  "mean_rouge2_fmeasure": 0.05750416506646284,
+  "mean_rougeL_fmeasure": 0.15798522806067136,
+  "mean_bertscore_f1": 0.8390241140127181,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "python": {
+      "num_samples": 300,
+      "mean_latency_seconds": 25.998488,
+      "mean_generated_word_count": 18.07,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.013821915324622486,
+      "mean_rouge1_fmeasure": 0.19867787265039624,
+      "mean_rouge2_fmeasure": 0.05750416506646284,
+      "mean_rougeL_fmeasure": 0.15798522806067136,
+      "mean_bertscore_f1": 0.8390241140127181,
+      "num_bertscore_skipped": 0
+    }
+  }
+}

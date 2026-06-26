@@ -1,0 +1,29 @@
+{
+  "input_file": "outputs/raw_generations/open-source/codegemma_2b_P1_zero_shot_20.jsonl",
+  "num_samples": 20,
+  "model_name": "google/codegemma-2b",
+  "prompt_template_id": "P1_zero_shot",
+  "mean_parameter_coverage": null,
+  "mean_return_coverage": null,
+  "mean_exception_coverage": null,
+  "mean_omission_rate": 0.0,
+  "hallucination_sample_rate": 0,
+  "mean_hallucination_count": 0,
+  "samples_with_expected_return": 0,
+  "samples_with_expected_exceptions": 0,
+  "samples_with_expected_parameters": 0,
+  "per_language": {
+    "python": {
+      "num_samples": 20,
+      "mean_parameter_coverage": null,
+      "mean_return_coverage": null,
+      "mean_exception_coverage": null,
+      "mean_omission_rate": 0.0,
+      "hallucination_sample_rate": 0,
+      "mean_hallucination_count": 0,
+      "samples_with_expected_return": 0,
+      "samples_with_expected_exceptions": 0,
+      "samples_with_expected_parameters": 0
+    }
+  }
+}

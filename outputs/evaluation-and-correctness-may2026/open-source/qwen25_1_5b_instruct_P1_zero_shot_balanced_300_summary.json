@@ -1,0 +1,57 @@
+{
+  "input_file": "outputs/raw_generations/open-source/qwen25_1_5b_instruct_P1_zero_shot_balanced_300.jsonl",
+  "num_samples": 300,
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "prompt_template_id": "P1_zero_shot",
+  "mean_latency_seconds": 39.61005866666667,
+  "mean_generated_word_count": 122.91333333333333,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.03127856929368621,
+  "mean_rouge1_fmeasure": 0.18471172576369232,
+  "mean_rouge2_fmeasure": 0.08010771740308664,
+  "mean_rougeL_fmeasure": 0.14640860646095474,
+  "mean_bertscore_f1": 0.8304564549525579,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "java": {
+      "num_samples": 100,
+      "mean_latency_seconds": 24.283277000000002,
+      "mean_generated_word_count": 124.35,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.008864744179958202,
+      "mean_rouge1_fmeasure": 0.18329726877968175,
+      "mean_rouge2_fmeasure": 0.050373903546014426,
+      "mean_rougeL_fmeasure": 0.130984406697877,
+      "mean_bertscore_f1": 0.8259354680776596,
+      "num_bertscore_skipped": 0
+    },
+    "javascript": {
+      "num_samples": 100,
+      "mean_latency_seconds": 26.093339,
+      "mean_generated_word_count": 129.66,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.004850783863073696,
+      "mean_rouge1_fmeasure": 0.14098264864133636,
+      "mean_rouge2_fmeasure": 0.02981168325385524,
+      "mean_rougeL_fmeasure": 0.10107071342624115,
+      "mean_bertscore_f1": 0.8147071999311447,
+      "num_bertscore_skipped": 0
+    },
+    "python": {
+      "num_samples": 100,
+      "mean_latency_seconds": 68.45356,
+      "mean_generated_word_count": 114.73,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.08012017983802674,
+      "mean_rouge1_fmeasure": 0.22985525987005884,
+      "mean_rouge2_fmeasure": 0.16013756540939025,
+      "mean_rougeL_fmeasure": 0.2071706992587461,
+      "mean_bertscore_f1": 0.8507266968488694,
+      "num_bertscore_skipped": 0
+    }
+  }
+}

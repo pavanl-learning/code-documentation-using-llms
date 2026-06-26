@@ -1,0 +1,31 @@
+{
+  "input_file": "outputs/raw_generations/open-source/qwen25_1_5b_instruct_P1_one_shot_python_400_v1.jsonl",
+  "num_samples": 400,
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "prompt_template_id": "OS",
+  "mean_latency_seconds": 69.3508985,
+  "mean_generated_word_count": 23.7225,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.01858342771721666,
+  "mean_rouge1_fmeasure": 0.25053567263654497,
+  "mean_rouge2_fmeasure": 0.06933048391674138,
+  "mean_rougeL_fmeasure": 0.20188441184962064,
+  "mean_bertscore_f1": 0.858551043937815,
+  "num_bertscore_skipped": 24,
+  "per_language": {
+    "python": {
+      "num_samples": 400,
+      "mean_latency_seconds": 69.3508985,
+      "mean_generated_word_count": 23.7225,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.01858342771721666,
+      "mean_rouge1_fmeasure": 0.25053567263654497,
+      "mean_rouge2_fmeasure": 0.06933048391674138,
+      "mean_rougeL_fmeasure": 0.20188441184962064,
+      "mean_bertscore_f1": 0.858551043937815,
+      "num_bertscore_skipped": 24
+    }
+  }
+}

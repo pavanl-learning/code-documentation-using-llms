@@ -1,0 +1,31 @@
+{
+  "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_one_shot_java_10_smoke_v2.jsonl",
+  "num_samples": 1,
+  "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "prompt_template_id": "OS",
+  "mean_latency_seconds": 39.1402,
+  "mean_generated_word_count": 37,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.0,
+  "mean_rouge1_fmeasure": 0.03636363636363636,
+  "mean_rouge2_fmeasure": 0.0,
+  "mean_rougeL_fmeasure": 0.03636363636363636,
+  "mean_bertscore_f1": 0.8039170503616333,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "java": {
+      "num_samples": 1,
+      "mean_latency_seconds": 39.1402,
+      "mean_generated_word_count": 37,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.0,
+      "mean_rouge1_fmeasure": 0.03636363636363636,
+      "mean_rouge2_fmeasure": 0.0,
+      "mean_rougeL_fmeasure": 0.03636363636363636,
+      "mean_bertscore_f1": 0.8039170503616333,
+      "num_bertscore_skipped": 0
+    }
+  }
+}

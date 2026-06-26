@@ -1,0 +1,29 @@
+{
+  "input_file": "outputs/raw_generations/commercial/gemini25flash_test3.jsonl",
+  "num_samples": 3,
+  "model_name": "gemini-2.5-flash",
+  "prompt_template_id": "ZS",
+  "mean_latency_seconds": 4.2609,
+  "mean_generated_word_count": 17,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_rouge1_fmeasure": 0.3641369279517947,
+  "mean_rouge2_fmeasure": 0.0799582027168234,
+  "mean_rougeL_fmeasure": 0.22125257562377712,
+  "mean_bertscore_f1": 0.8630897402763367,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "python": {
+      "num_samples": 3,
+      "mean_latency_seconds": 4.2609,
+      "mean_generated_word_count": 17,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_rouge1_fmeasure": 0.3641369279517947,
+      "mean_rouge2_fmeasure": 0.0799582027168234,
+      "mean_rougeL_fmeasure": 0.22125257562377712,
+      "mean_bertscore_f1": 0.8630897402763367,
+      "num_bertscore_skipped": 0
+    }
+  }
+}

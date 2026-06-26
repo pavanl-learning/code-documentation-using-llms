@@ -1,0 +1,29 @@
+{
+  "input_file": "outputs/raw_generations/commercial/gpt54_P1_zero_shot_python_10_v1.jsonl",
+  "num_samples": 10,
+  "model_name": "gpt-5.4",
+  "prompt_template_id": "ZS",
+  "mean_latency_seconds": 0.0,
+  "mean_generated_word_count": 14,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_rouge1_fmeasure": 0.44850529469975275,
+  "mean_rouge2_fmeasure": 0.17428785596724017,
+  "mean_rougeL_fmeasure": 0.3965817486454554,
+  "mean_bertscore_f1": 0.8988787889480591,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "python": {
+      "num_samples": 10,
+      "mean_latency_seconds": 0.0,
+      "mean_generated_word_count": 14,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_rouge1_fmeasure": 0.44850529469975275,
+      "mean_rouge2_fmeasure": 0.17428785596724017,
+      "mean_rougeL_fmeasure": 0.3965817486454554,
+      "mean_bertscore_f1": 0.8988787889480591,
+      "num_bertscore_skipped": 0
+    }
+  }
+}

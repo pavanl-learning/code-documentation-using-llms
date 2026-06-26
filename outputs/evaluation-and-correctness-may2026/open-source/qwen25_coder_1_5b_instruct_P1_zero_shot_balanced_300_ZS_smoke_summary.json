@@ -1,0 +1,31 @@
+{
+  "input_file": "outputs/raw_generations/open-source/qwen25_coder_1_5b_instruct_P1_zero_shot_balanced_300_ZS_smoke.jsonl",
+  "num_samples": 6,
+  "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "prompt_template_id": "ZS",
+  "mean_latency_seconds": 26.802833333333332,
+  "mean_generated_word_count": 75.66666666666667,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.006261552308510271,
+  "mean_rouge1_fmeasure": 0.21432086754386406,
+  "mean_rouge2_fmeasure": 0.06000431459760575,
+  "mean_rougeL_fmeasure": 0.15846611125356772,
+  "mean_bertscore_f1": 0.8419444561004639,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "python": {
+      "num_samples": 6,
+      "mean_latency_seconds": 26.802833333333332,
+      "mean_generated_word_count": 75.66666666666667,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.006261552308510271,
+      "mean_rouge1_fmeasure": 0.21432086754386406,
+      "mean_rouge2_fmeasure": 0.06000431459760575,
+      "mean_rougeL_fmeasure": 0.15846611125356772,
+      "mean_bertscore_f1": 0.8419444561004639,
+      "num_bertscore_skipped": 0
+    }
+  }
+}

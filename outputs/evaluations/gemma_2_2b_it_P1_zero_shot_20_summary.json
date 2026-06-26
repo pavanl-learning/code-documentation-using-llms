@@ -1,0 +1,13 @@
+{
+  "input_file": "outputs/raw_generations/open-source/gemma_2_2b_it_P1_zero_shot_20.jsonl",
+  "num_samples": 20,
+  "model_name": "google/gemma-2-2b-it",
+  "prompt_template_id": "P1_zero_shot",
+  "mean_latency_seconds": 40.7704,
+  "mean_generated_word_count": 66.25,
+  "mean_rouge1_fmeasure": 0.32322740516785137,
+  "mean_rouge2_fmeasure": 0.2574087589278878,
+  "mean_rougeL_fmeasure": 0.30700415912983786,
+  "mean_bertscore_f1": 0.8653039869509245,
+  "num_bertscore_skipped": 1
+}

@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "languages": [
+    "python",
+    "java",
+    "javascript"
+  ],
+  "samples_per_language": 150,
+  "min_code_lines": 3,
+  "max_code_lines": 80,
+  "min_doc_chars": 20,
+  "max_doc_chars": 400,
+  "summary": {
+    "python": {
+      "raw_train_rows": 412178,
+      "filtered_rows": 326923,
+      "selected_rows": 150
+    },
+    "java": {
+      "raw_train_rows": 454451,
+      "filtered_rows": 358276,
+      "selected_rows": 150
+    },
+    "javascript": {
+      "raw_train_rows": 123889,
+      "filtered_rows": 97495,
+      "selected_rows": 150
+    }
+  },
+  "total_selected": 450
+}

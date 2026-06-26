@@ -1,0 +1,54 @@
+# Local-only quarantine
+archive/local_only/
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*api*key*
+*API*KEY*
+*secret*
+*token*
+Gemini_api_keys.xlsx
+
+# Python/runtime artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Large raw datasets and caches
+data/raw/
+**/hf_cache/
+**/*.arrow
+**/*.parquet
+**/*.jsonl.gz
+
+# Model artifacts and checkpoints
+checkpoints/
+models/
+adapters/
+**/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+optimizer.pt
+scheduler.pt
+trainer_state.json
+
+# Archives and installers
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+installers/
+
+# Local editor state
+.vscode/
+.idea/

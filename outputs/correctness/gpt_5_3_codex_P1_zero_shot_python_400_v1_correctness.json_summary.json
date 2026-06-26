@@ -1,0 +1,34 @@
+{
+  "input_file": "outputs/raw_generations/commercial/gpt_5_3_codex_P1_zero_shot_python_400_v1.jsonl",
+  "source_file": "data/processed/prompted_shots/P1_zero_shot_python_400_ZS.jsonl",
+  "num_samples": 400,
+  "model_name": "gpt-5.3-codex",
+  "prompt_template_id": "ZS",
+  "samples_with_code": 400,
+  "samples_with_parse_failures": 6,
+  "samples_with_expected_parameters": 312,
+  "samples_with_expected_return": 274,
+  "samples_with_expected_exceptions": 64,
+  "mean_parameter_coverage": 0.5734813797313797,
+  "mean_return_coverage": 0.7554744525547445,
+  "mean_exception_coverage": 0.78125,
+  "mean_omission_rate": 0.33153405444510564,
+  "hallucination_sample_rate": 0.035,
+  "mean_hallucination_count": 0.0375,
+  "per_language": {
+    "python": {
+      "num_samples": 400,
+      "samples_with_code": 400,
+      "samples_with_parse_failures": 6,
+      "samples_with_expected_parameters": 312,
+      "samples_with_expected_return": 274,
+      "samples_with_expected_exceptions": 64,
+      "mean_parameter_coverage": 0.5734813797313797,
+      "mean_return_coverage": 0.7554744525547445,
+      "mean_exception_coverage": 0.78125,
+      "mean_omission_rate": 0.33153405444510564,
+      "hallucination_sample_rate": 0.035,
+      "mean_hallucination_count": 0.0375
+    }
+  }
+}

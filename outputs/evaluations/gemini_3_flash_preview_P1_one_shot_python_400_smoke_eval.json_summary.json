@@ -1,0 +1,31 @@
+{
+  "input_file": "outputs/raw_generations/gemini_3_flash_preview_P1_one_shot_python_400_smoke.jsonl",
+  "num_samples": 3,
+  "model_name": "gemini-3-flash-preview",
+  "prompt_template_id": "OS",
+  "mean_latency_seconds": 6.5502,
+  "mean_generated_word_count": 15.666666666666666,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.017567863688740144,
+  "mean_rouge1_fmeasure": 0.2244949494949495,
+  "mean_rouge2_fmeasure": 0.043478260869565216,
+  "mean_rougeL_fmeasure": 0.2244949494949495,
+  "mean_bertscore_f1": 0.8719761570294698,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "python": {
+      "num_samples": 3,
+      "mean_latency_seconds": 6.5502,
+      "mean_generated_word_count": 15.666666666666666,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.017567863688740144,
+      "mean_rouge1_fmeasure": 0.2244949494949495,
+      "mean_rouge2_fmeasure": 0.043478260869565216,
+      "mean_rougeL_fmeasure": 0.2244949494949495,
+      "mean_bertscore_f1": 0.8719761570294698,
+      "num_bertscore_skipped": 0
+    }
+  }
+}

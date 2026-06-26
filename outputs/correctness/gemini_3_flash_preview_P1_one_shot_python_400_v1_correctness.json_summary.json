@@ -1,0 +1,34 @@
+{
+  "input_file": "outputs/raw_generations/commercial/gemini_3_flash_preview_P1_one_shot_python_400_v1.jsonl",
+  "source_file": "data/processed/prompted_shots/P1_one_shot_python_400.jsonl",
+  "num_samples": 17,
+  "model_name": "gemini-3-flash-preview",
+  "prompt_template_id": "OS",
+  "samples_with_code": 17,
+  "samples_with_parse_failures": 0,
+  "samples_with_expected_parameters": 10,
+  "samples_with_expected_return": 8,
+  "samples_with_expected_exceptions": 3,
+  "mean_parameter_coverage": 0.5166666666666666,
+  "mean_return_coverage": 0.375,
+  "mean_exception_coverage": 0.0,
+  "mean_omission_rate": 0.5666666666666667,
+  "hallucination_sample_rate": 0,
+  "mean_hallucination_count": 0,
+  "per_language": {
+    "python": {
+      "num_samples": 17,
+      "samples_with_code": 17,
+      "samples_with_parse_failures": 0,
+      "samples_with_expected_parameters": 10,
+      "samples_with_expected_return": 8,
+      "samples_with_expected_exceptions": 3,
+      "mean_parameter_coverage": 0.5166666666666666,
+      "mean_return_coverage": 0.375,
+      "mean_exception_coverage": 0.0,
+      "mean_omission_rate": 0.5666666666666667,
+      "hallucination_sample_rate": 0,
+      "mean_hallucination_count": 0
+    }
+  }
+}

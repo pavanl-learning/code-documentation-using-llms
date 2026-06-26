@@ -1,0 +1,31 @@
+{
+  "input_file": "outputs/raw_generations/open-source-fine-tuned/gemma_2_2b_it_lora_multilang/gemma_2_2b_it_lora_multilang_SMOKE_python.jsonl",
+  "num_samples": 10,
+  "model_name": "gemma_2_2b_it_lora_multilang",
+  "prompt_template_id": "ZS",
+  "mean_latency_seconds": 5.99664,
+  "mean_generated_word_count": 14.7,
+  "exact_match_accuracy": 0,
+  "normalized_exact_match_accuracy": 0,
+  "mean_bleu": 0.04459604603926786,
+  "mean_rouge1_fmeasure": 0.3442421644245721,
+  "mean_rouge2_fmeasure": 0.14725603567690773,
+  "mean_rougeL_fmeasure": 0.30217342745668124,
+  "mean_bertscore_f1": 0.8802843034267426,
+  "num_bertscore_skipped": 0,
+  "per_language": {
+    "python": {
+      "num_samples": 10,
+      "mean_latency_seconds": 5.99664,
+      "mean_generated_word_count": 14.7,
+      "exact_match_accuracy": 0,
+      "normalized_exact_match_accuracy": 0,
+      "mean_bleu": 0.04459604603926786,
+      "mean_rouge1_fmeasure": 0.3442421644245721,
+      "mean_rouge2_fmeasure": 0.14725603567690773,
+      "mean_rougeL_fmeasure": 0.30217342745668124,
+      "mean_bertscore_f1": 0.8802843034267426,
+      "num_bertscore_skipped": 0
+    }
+  }
+}
